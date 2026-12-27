@@ -1,2 +1,2 @@
 # GitDemo
-Starting thing just demo purpose
+A website on Laundry Service and Laundry Mart.

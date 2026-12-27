@@ -1,1 +1,66 @@
-<p>Hello World!</p>
+<html>
+<head>
+    <title>Laundry Mart</title>
+</head>
+<body>
+    <h1>Welcome to Laundry Wallah/Laundry Mart</h1>     
+    <p>Welcome to our laundry service! We provide high-quality laundry services at affordable prices. Your one - stop solution for all your laundry needs. Our team is dedicated to providing excellent service and ensuring your clothes are cleaned to perfection. We takecare of your clothes with the utmost attention to detail. </p>
+    <img src="Laundry.jpg" alt="Laundry Service" width="500" height="300">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Washing and Drying</li>
+        <li>Ironing and Folding</li>
+        <li>Stain Removal</li>
+        <li>Pickup and Delivery</li>
+        <li>Specialized Cleaning for Delicate Fabrics</li>
+    </ul>
+    <h2>Price List</h2>
+    <table border="1">
+        <tr>
+            <th>Service</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Washing and Drying</td>
+            <td>$10 per load</td>
+        </tr>
+        <tr>
+            <td>Ironing and Folding</td>
+            <td>$5 per load</td>
+        </tr>
+        <tr>
+            <td>Stain Removal</td>
+            <td>$15 per item</td>
+        </tr>
+        <tr>
+            <td>Pickup and Delivery</td>
+            <td>$5 per trip</td>
+        </tr>
+        <tr>
+            <td>Specialized Cleaning for Delicate Fabrics</td>
+            <td>$20 per item</td>
+        </tr>
+    </table>
+<h2>Book Now</h2>
+    <form action="submit_booking.php" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br>
+        <label for="service">Select Service:</label><br>
+        <select id="service" name="service">
+            <option value="washing">Washing and Drying</option>
+            <option value="ironing">Ironing and Folding</option>
+            <option value="stain_removal">Stain Removal</option>
+            <option value="pickup_delivery">Pickup and Delivery</option>
+            <option value="specialized_cleaning">Specialized Cleaning for Delicate Fabrics</option>
+        </select><br><br>
+        <input type="submit" value="Book Now">
+    </form>
+    <hr>
+<h3>Contact Us</h3>
+    <p>If you have any questions or would like to schedule a pickup, please contact us at:</p>
+    <ul>
+        <li>Email: info@laundrymart.com</li>
+        <li>Phone: (123) 456-7890</li>
+    </ul>
